@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthAPI", "AuthAPI\AuthAPI.csproj", "{B12844EE-9DBA-464C-8D99-972FE002F549}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B12844EE-9DBA-464C-8D99-972FE002F549}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B12844EE-9DBA-464C-8D99-972FE002F549}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B12844EE-9DBA-464C-8D99-972FE002F549}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B12844EE-9DBA-464C-8D99-972FE002F549}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A3D15D6A-B03E-40ED-9712-7C28EC221926}
+	EndGlobalSection
+EndGlobal
